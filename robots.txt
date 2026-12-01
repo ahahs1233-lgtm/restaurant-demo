@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahahs1233-lgtm.github.io/sitemap.xml

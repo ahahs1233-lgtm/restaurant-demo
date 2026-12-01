@@ -1,0 +1,6 @@
+{
+  "name": "ذوق | Thawq — مطعم ومشويات فاخرة",
+  "description": "تطبيق طلب الطعام وحجز الطاولات التجريبي لمطعم ذوق — تجربة طعام عراقية وعالمية فاخرة في بغداد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
